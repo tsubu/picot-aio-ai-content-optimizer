@@ -4,7 +4,7 @@
  * Plugin Name: Picot AIO AI Content Optimizer
  * Plugin URI: https://github.com/tsubu/picot-aio-ai-content-optimizer
  * Description: AI-powered content analysis and optimization using Google Gemini via the WordPress AI Client. Provides SEO advice, content recommendations, and automated image generation for WordPress posts and pages.
- * Version: 1.1.2
+ * Version: 1.1.3
  * Requires at least: 7.0
  * Requires PHP: 8.3
  * Author: tsubu
@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
 
 
 // Define plugin constants
-define('PICOT_AIO_OPTIMIZER_VERSION', '1.1.2');
+define('PICOT_AIO_OPTIMIZER_VERSION', '1.1.3');
 define('PICOT_AIO_OPTIMIZER_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('PICOT_AIO_OPTIMIZER_PLUGIN_PATH', plugin_dir_path(__FILE__));
 
@@ -42,6 +42,7 @@ require_once PICOT_AIO_OPTIMIZER_PLUGIN_PATH . 'includes/database.php';
 require_once PICOT_AIO_OPTIMIZER_PLUGIN_PATH . 'includes/admin-views.php';
 require_once PICOT_AIO_OPTIMIZER_PLUGIN_PATH . 'includes/rest-handlers.php';
 require_once PICOT_AIO_OPTIMIZER_PLUGIN_PATH . 'includes/media.php';
+require_once PICOT_AIO_OPTIMIZER_PLUGIN_PATH . 'includes/mcp-integration.php';
 
 /**
  * Main plugin class
@@ -64,6 +65,8 @@ class PicotAioOptimizer
 
         // DB 初期化は管理画面のみ。フロントの毎リクエスト実行を避ける。
         add_action('admin_init', array('PicotAioOptimizer_Database', 'gar_init_db'));
+
+        PicotAioOptimizer_Mcp_Integration::init();
     }
 
     public function maybe_show_ai_plugin_notice()

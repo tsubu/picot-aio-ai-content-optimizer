@@ -4,7 +4,7 @@ Donate link: https://github.com/tsubu/picot-aio-ai-content-optimizer
 Tags: ai, gemini, seo, content-quality, rewrite
 Requires at least: 7.0
 Tested up to: 7.1
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 Requires PHP: 8.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -88,6 +88,9 @@ Yes. When the Classic Editor is active, the plugin automatically shows a meta bo
 
 == Changelog ==
 
+= 1.1.3 =
+* Added Picot MCP integration (`picot_aio_optimizer` tool) for analyze and rewrite.
+
 = 1.1.2 =
 * Added shared rewrite and image prompts in settings, applied on every rewrite and image generation.
 * Hide image discovery controls when image generation is disabled.
@@ -117,6 +120,9 @@ Yes. When the Classic Editor is active, the plugin automatically shows a meta bo
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.3 =
+Adds Picot MCP integration for analyze and rewrite.
 
 = 1.1.2 =
 Adds shared rewrite/image prompts and hides image tools when image generation is off.
