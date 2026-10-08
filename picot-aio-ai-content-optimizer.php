@@ -7,6 +7,7 @@
  * Version: 1.1.3
  * Requires at least: 7.0
  * Requires PHP: 8.3
+ * Tested up to: 7.2
  * Author: tsubu
  * Author URI: https://picot.tokyo/
  * License: GPL v2 or later
