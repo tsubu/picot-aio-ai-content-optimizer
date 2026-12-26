@@ -6,7 +6,7 @@
  * Description: AI-powered content analysis and optimization using Google Gemini via the WordPress AI Client. Provides SEO advice, content recommendations, and automated image generation for WordPress posts and pages.
  * Version: 1.1.3
  * Requires at least: 7.0
- * Requires PHP: 8.3
+ * Requires PHP: 8.0
  * Tested up to: 7.3
  * Author: tsubu
  * Author URI: https://picot.tokyo/
