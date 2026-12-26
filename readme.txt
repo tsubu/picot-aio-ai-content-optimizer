@@ -4,7 +4,7 @@ Donate link: https://github.com/tsubu/picot-aio-ai-content-optimizer
 Tags: ai, gemini, seo, content-quality, rewrite
 Requires at least: 7.0
 Tested up to: 7.3
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 Requires PHP: 8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -88,6 +88,10 @@ Yes. When the Classic Editor is active, the plugin automatically shows a meta bo
 
 == Changelog ==
 
+= 1.1.4 =
+* Lowered the minimum PHP version to 8.0.
+* Tested up to WordPress 7.3.
+
 = 1.1.3 =
 * Added Picot MCP integration (`picot_aio_optimizer` tool) for analyze and rewrite.
 
@@ -120,6 +124,9 @@ Yes. When the Classic Editor is active, the plugin automatically shows a meta bo
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.4 =
+Lowers the minimum PHP version to 8.0.
 
 = 1.1.3 =
 Adds Picot MCP integration for analyze and rewrite.

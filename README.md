@@ -4,7 +4,7 @@ Contributors: tsubu
 Requires at least: 7.0  
 Tested up to: 7.3  
 Requires PHP: 8.0  
-Stable tag: 1.1.2  
+Stable tag: 1.1.4  
 License: GPLv2 or later  
 
 AI-powered content analysis and optimization plugin for WordPress using Google Gemini API. It acts as your personal SEO and AIO consultant, providing actionable advice based on Google's Search Quality Rater Guidelines (E-E-A-T).
